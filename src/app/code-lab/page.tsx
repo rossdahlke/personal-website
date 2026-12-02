@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import { director, graduateStudents, upcomingTalks, pastTalks } from '@/data/lab'
+import { director, members, upcomingTalks, pastTalks } from '@/data/lab'
 import type { LabMember } from '@/data/lab'
 
 export const metadata = {
@@ -97,9 +97,8 @@ export default function CodeLab() {
             <MemberCard member={director} />
           </div>
 
-          <h3 className="text-lg font-medium mb-6">Graduate Students</h3>
           <div className="grid grid-cols-1 min-[832px]:grid-cols-2 gap-6">
-            {graduateStudents.map((member) => (
+            {members.map((member) => (
               <MemberCard key={member.name} member={member} />
             ))}
           </div>

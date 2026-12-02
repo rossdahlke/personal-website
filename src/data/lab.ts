@@ -53,38 +53,68 @@ export const pastTalks: Talk[] = [
 ]
 
 const AFFILIATION = [
-  'School of Journalism and Mass Communication,',
+  'School of Journalism and Mass Communication',
   'University of Wisconsin\u2013\u2060Madison',
 ]
 
 export const director: LabMember = {
   name: 'Ross Dahlke',
-  details: ['Director, CODE Lab', 'Assistant Professor,', ...AFFILIATION],
+  details: ['Director, CODE Lab', 'Assistant Professor', ...AFFILIATION],
   photo: '/images/_MG_2663.jpeg',
   photoPosition: '50% 25%',
   website: '/',
   email: 'ross.dahlke@wisc.edu',
 }
 
-export const graduateStudents: LabMember[] = [
+export const members: LabMember[] = [
+  {
+    name: 'Laila Abbas',
+    details: ['PhD Student', ...AFFILIATION],
+    photo: '/images/abbas-laila.jpg',
+  },
   {
     name: 'Yingqi (Vicky) Huang',
-    details: ['Research MA Student,', ...AFFILIATION],
+    details: ['Research MA Student', ...AFFILIATION],
     photo: '/images/huang-yingqi.jpg',
   },
   {
     name: 'Hyerin Kwon',
-    details: ['PhD Candidate,', ...AFFILIATION],
+    details: ['PhD Candidate', ...AFFILIATION],
     photo: '/images/kwon-hyerin.jpeg',
   },
   {
+    name: 'Xinghan (Hayley) Wang',
+    details: ['PhD Student', ...AFFILIATION],
+    photo: '/images/wang-xinghan.jpg',
+  },
+  {
     name: 'Yanshu (Sybil) Wang',
-    details: ['PhD Student,', ...AFFILIATION],
+    details: ['PhD Student', ...AFFILIATION],
     photo: '/images/wang-yanshu.jpg',
   },
   {
+    name: 'Zhuoyu (Jade) Wang',
+    details: [
+      'PhD Candidate',
+      'School of Journalism',
+      'Fudan University',
+      'Visiting Scholar',
+      ...AFFILIATION,
+    ],
+    photo: '/images/wang-zhuoyu.jpg',
+  },
+  {
+    name: 'Dr. Shelly Yaxuan Yin',
+    details: [
+      'Postdoctoral Researcher',
+      'Department of Computer and Information Science',
+      'University of Pennsylvania',
+    ],
+    photo: '/images/yin-yaxuan.jpg',
+  },
+  {
     name: 'Haotian (Barry) Zhao',
-    details: ['PhD Student,', ...AFFILIATION],
+    details: ['PhD Student', ...AFFILIATION],
     photo: '/images/zhao-haotian.jpg',
   },
 ]
