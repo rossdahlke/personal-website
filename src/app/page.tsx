@@ -125,10 +125,7 @@ export default function Home() {
           <div className="space-y-4 md:space-y-6">
             <div className="card">
               <p className="text-base md:text-lg leading-relaxed mb-0">
-                I am an assistant professor at the University of Wisconsin–Madison School of Journalism and Mass Communication, where I direct the <Link href="/code-lab">CODE Lab</Link>. I use large-scale digital trace data to examine what news and information people encounter on the open web, in private messages, and through AI assistants such as ChatGPT, and how that exposure affects their beliefs and behavior.
-              </p>
-              <p className="text-base md:text-lg leading-relaxed mt-4 mb-0">
-                I also study how prediction markets respond to news, polls, and misleading claims, how odds can be manipulated, and how media coverage of those odds shapes public expectations.
+                I am an assistant professor at the University of Wisconsin–Madison School of Journalism and Mass Communication, where I direct the <Link href="/code-lab">CODE Lab</Link>. I use large-scale digital trace data to examine what news and information people encounter on the open web, in private messages, and through AI assistants such as ChatGPT, and how that exposure affects their beliefs and behavior. I also study how prediction markets respond to news, polls, and misleading claims, how odds can be manipulated, and how media coverage of those odds shapes public expectations.
               </p>
               <p className="text-base md:text-lg leading-relaxed mt-4 mb-0">
                 My research has been published in journals and venues including the <em>Proceedings of the National Academy of Sciences</em> (PNAS), <em>Nature Human Behaviour</em>, <em>Journal of Computer-Mediated Communication</em>, <em>Proceedings of the ACM on Human-Computer Interaction</em> (CSCW), and <em>Proceedings of the CHI Conference on Human Factors in Computing Systems</em>. My work has been covered by <em>The New York Times</em>, <em>The Washington Post</em>, and CNBC. I received my PhD from Stanford University, where I was a Knight-Hennessy Scholar and Stanford Data Science Scholar.
