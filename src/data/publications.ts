@@ -17,6 +17,15 @@ export type Publication = {
 
 export const publications: Publication[] = [
   {
+    title: "Exposure to untrustworthy and AI-generated untrustworthy websites in the 2024 U.S. election",
+    authors: "Dahlke*, R., Moore*, R. C., & Hancock, J. T.",
+    isCoFirstAuthored: true,
+    year: 2026,
+    journal: "Nature Communications",
+    doi: "https://doi.org/10.1038/s41467-026-80223-2",
+    pdf: "/papers/dahlke-2026-ai-untrustworthy.pdf"
+  },
+  {
     title: "Multi-platform referrers of misinformation: A comparative analysis of misinformation visits referred by Facebook, Twitter, Instagram, Reddit, YouTube, Snapchat, and TikTok",
     authors: "Dahlke, R., Moore, R. C., Adib-Azpeitia, D., Ugander, J., & Hancock, J. T.",
     year: 2026,
@@ -229,15 +238,6 @@ export const publications: Publication[] = [
 ]
 
 export const preprints: Publication[] = [
-  {
-    title: "Exposure to (AI-generated) untrustworthy websites in the 2024 US election",
-    authors: "Dahlke*, R., Moore*, R. C., & Hancock, J. T.",
-    isCoFirstAuthored: true,
-    year: 2026,
-    journal: "OSF Preprints",
-    doi: "https://doi.org/10.31234/osf.io/qtdmg_v1",
-    pdf: "/papers/dahlke-2026-ai-untrustworthy.pdf"
-  },
   {
     title: "The public sphere in private spaces: Quantifying political computer-mediated communication in personal messaging",
     authors: "Dahlke, R., & Hancock, J.",
