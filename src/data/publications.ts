@@ -7,6 +7,7 @@ export type Publication = {
   pages?: string
   doi?: string
   pdf?: string
+  supplement?: string
   mediaCoverage?: Array<{
     url: string
     outlet: string
@@ -23,7 +24,8 @@ export const publications: Publication[] = [
     year: 2026,
     journal: "Nature Communications",
     doi: "https://doi.org/10.1038/s41467-026-80223-2",
-    pdf: "/papers/dahlke-2026-ai-untrustworthy.pdf"
+    pdf: "/papers/dahlke-2026-ai-untrustworthy.pdf",
+    supplement: "/papers/dahlke-2026-ai-untrustworthy-si.pdf"
   },
   {
     title: "Multi-platform referrers of misinformation: A comparative analysis of misinformation visits referred by Facebook, Twitter, Instagram, Reddit, YouTube, Snapchat, and TikTok",
