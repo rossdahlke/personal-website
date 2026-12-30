@@ -15,6 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/media',
     '/resources',
     '/code-lab',
+    '/code-lab/reports/who-uses-polymarket',
   ].map((route) => ({
     url: `${siteUrl}${route}`,
   }))

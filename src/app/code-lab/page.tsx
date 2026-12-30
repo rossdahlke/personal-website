@@ -123,6 +123,9 @@ export default function CodeLab() {
               <p className="text-base leading-relaxed pl-8 -indent-8">
                 Huang, Y., &amp; Dahlke, R. (2026). Who Reports Using Polymarket? A Demographic, Attitudinal, and Political Analysis. <em>CODE Lab, University of Wisconsin–Madison</em>. <a href="https://rossdahlke.com/codelab/polymarket-users-2026.pdf" target="_blank" rel="noopener noreferrer">https://rossdahlke.com/codelab/polymarket-users-2026.pdf</a>
               </p>
+              <p className="text-sm text-[var(--muted)] pl-8 mb-0">
+                <Link href="/code-lab/reports/who-uses-polymarket">Read the summary</Link>
+              </p>
             </div>
           </div>
 
