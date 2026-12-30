@@ -91,7 +91,29 @@ export const publications: Publication[] = [
     volume: "123(5)",
     pages: "e2519944123",
     doi: "https://doi.org/10.1073/pnas.2519944123",
-    pdf: "/papers/kim-2026-voter-suppression.pdf"
+    pdf: "/papers/kim-2026-voter-suppression.pdf",
+    mediaCoverage: [
+      {
+        outlet: "Wisconsin Public Radio",
+        url: "https://www.wpr.org/news/racially-targeted-voter-suppression-ads-online-2016-election-turnout-wisconsin"
+      },
+      {
+        outlet: "PsyPost",
+        url: "https://www.psypost.org/digital-voter-suppression-ads-tied-to-lower-election-turnout/"
+      },
+      {
+        outlet: "On Wisconsin Magazine",
+        url: "https://onwisconsin.uwalumni.com/how-ads-suppress-voter-turnout/"
+      },
+      {
+        outlet: "The Badger Herald",
+        url: "https://badgerherald.com/news/2026/02/26/this-study-provides-a-smoking-gun-uw-experts-provide-evidence-of-digital-voter-suppression-on-social-media/"
+      },
+      {
+        outlet: "UW–Madison News",
+        url: "https://news.wisc.edu/research-shows-social-media-advertising-suppresses-voting-in-targeted-communities/"
+      }
+    ]
   },
   {
     title: "Going light: The effects of minimal mobile phone adoption on young adults' well-being depend on motivation",
@@ -109,6 +131,10 @@ export const publications: Publication[] = [
       {
         outlet: "CNBC",
         url: "https://www.cnbc.com/2026/05/16/we-switched-to-flip-phones-for-4-days-as-a-smartphone-detox.html"
+      },
+      {
+        outlet: "The Stanford Daily",
+        url: "https://stanforddaily.com/2024/05/21/going-light-students-ditch-smartphones-in-mental-health-study/"
       }
     ]
   },
@@ -234,6 +260,14 @@ export const publications: Publication[] = [
       {
         outlet: "The Daily Beast",
         url: "https://www.thedailybeast.com/stanford-study-finds-less-people-clicked-on-fake-news-sites-in-2020-election/"
+      },
+      {
+        outlet: "Futurity",
+        url: "https://www.futurity.org/misinformation-politics-elections-2911922-2/"
+      },
+      {
+        outlet: "Stanford Report",
+        url: "https://news.stanford.edu/stories/2023/04/2020-election-saw-fewer-people-clicking-misinformation-websites-stanford-study-finds"
       }
     ]
   }
