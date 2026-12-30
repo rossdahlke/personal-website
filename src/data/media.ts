@@ -8,6 +8,13 @@ export type MediaItem = {
 
 export const media: MediaItem[] = [
   {
+    outlet: "Quartz",
+    title: "Kalshi and Polymarket claim 98% accuracy on midterm race calls",
+    url: "https://qz.com/kalshi-polymarket-98-accuracy-midterm-races-110626",
+    date: "2026-11-06",
+    topic: "Prediction Markets"
+  },
+  {
     outlet: "The Hill",
     title: "Prediction markets foresaw Democratic dominance in midterm elections",
     url: "https://thehill.com/policy/sports-gaming/6199204-prediction-markets-midterm-accuracy/",
@@ -20,6 +27,20 @@ export const media: MediaItem[] = [
     url: "https://www.washingtonpost.com/politics/2026/11/03/nearly-19-billion-traded-midterms-booming-prediction-markets/",
     date: "2026-11-03",
     topic: "Prediction Markets"
+  },
+  {
+    outlet: "Wisconsin Alumni Association",
+    title: "On the UW Now Live, Professors Barry Burden and Ross Dahlke Discuss AI and the Midterm Elections",
+    url: "https://www.uwalumni.com/news/on-the-uw-now-livestream-professors-barry-burden-and-ross-dahlke-discuss-ai-and-the-midterm-elections/",
+    date: "2026-10-30",
+    topic: "Generative AI"
+  },
+  {
+    outlet: "Wisconsin Alumni Association",
+    title: "Journalism Professor Ross Dahlke Discusses AI and Elections on the UW Now Livestream",
+    url: "https://www.uwalumni.com/news/journalism-professor-ross-dahlke-discusses-ai-and-elections-on-the-uw-now-livestream/",
+    date: "2026-10-23",
+    topic: "Generative AI"
   },
   {
     outlet: "cleveland.com",
@@ -86,6 +107,14 @@ export const media: MediaItem[] = [
     date: "2026-03-31",
     topic: "Smartphones & Well-being"
   },
+  // Coverage of "Targeted digital voter suppression efforts likely decrease voter turnout"
+  {
+    outlet: "UW–Madison News",
+    title: "Research shows social media advertising suppresses voting in targeted communities",
+    url: "https://news.wisc.edu/research-shows-social-media-advertising-suppresses-voting-in-targeted-communities/",
+    date: "2026-02-19",
+    topic: "Misinformation & Elections"
+  },
   // Political communication commentary
   {
     outlet: "Madison Magazine",
@@ -136,6 +165,13 @@ export const media: MediaItem[] = [
     title: "Misinformation Defense Worked in 2020, Up to a Point, Study Finds",
     url: "https://www.nytimes.com/2023/04/13/business/media/misinformation-2020-election-study.html",
     date: "2023-04-13",
+    topic: "Misinformation & Elections"
+  },
+  {
+    outlet: "Futurity",
+    title: "Are people getting better at avoiding misinformation?",
+    url: "https://www.futurity.org/misinformation-politics-elections-2911922-2/",
+    date: "2023-04-27",
     topic: "Misinformation & Elections"
   },
   {

@@ -19,6 +19,10 @@ export default function Media() {
           <p className="text-xl font-normal text-[var(--muted)] leading-relaxed max-w-2xl">
             Press coverage and media mentions.
           </p>
+          <p className="mt-4 mb-0 text-base md:text-lg leading-relaxed text-[var(--muted)]">
+            I talk with journalists and give talks about AI and elections, prediction markets such as Polymarket and Kalshi, misinformation, and smartphones and well-being. For interviews or talks, email me at{' '}
+            <a href="mailto:ross.dahlke@wisc.edu" className="text-[var(--link)] hover:text-[var(--link-hover)]">ross.dahlke@wisc.edu</a>.
+          </p>
         </header>
 
         <div className="space-y-8">

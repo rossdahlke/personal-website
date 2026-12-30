@@ -2,6 +2,9 @@ import Image from "next/image";
 import Link from "next/link";
 
 export const metadata = {
+  title: {
+    absolute: 'Ross Dahlke | AI, Prediction Markets and Misinformation Researcher, UW–Madison',
+  },
   alternates: {
     canonical: '/',
   },
