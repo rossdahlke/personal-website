@@ -1,8 +1,12 @@
 import Image from 'next/image'
 import Link from 'next/link'
+import { notFound } from 'next/navigation'
 import { upcomingTalks, pastTalks } from '@/data/lab'
 
 const allTalks = [...upcomingTalks, ...pastTalks]
+
+// Unknown slugs return a 404 status instead of a 200 error page.
+export const dynamicParams = false
 
 export function generateStaticParams() {
   return allTalks.map((talk) => ({ slug: talk.slug }))
@@ -24,7 +28,7 @@ export default function TalkPage({ params }: { params: { slug: string } }) {
   const talk = allTalks.find((t) => t.slug === params.slug)
 
   if (!talk) {
-    return <div className="section"><p>Talk not found.</p></div>
+    notFound()
   }
 
   return (

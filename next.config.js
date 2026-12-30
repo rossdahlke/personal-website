@@ -32,6 +32,22 @@ const nextConfig = {
         destination: '/code-lab',
         permanent: true,
       },
+      // Retired URLs that search engines and old links may still request.
+      {
+        source: '/white-papers/:file*',
+        destination: '/codelab/:file*',
+        permanent: true,
+      },
+      {
+        source: '/teaching/j677-data-analysis',
+        destination: '/teaching/j677-spring-2025',
+        permanent: true,
+      },
+      {
+        source: '/:page(tutorial|tutorial.html|rendered-tutorial)',
+        destination: '/resources/visualizing-single-participant-data',
+        permanent: true,
+      },
     ]
   },
   // Add public directory as a static asset directory

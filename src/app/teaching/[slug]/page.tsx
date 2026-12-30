@@ -1,4 +1,8 @@
+import { notFound } from 'next/navigation'
 import { courseData } from '@/data/courses'
+
+// Unknown slugs return a 404 status instead of a 200 error page.
+export const dynamicParams = false
 
 export function generateStaticParams() {
   return Object.keys(courseData).map((slug) => ({ slug }))
@@ -20,7 +24,7 @@ export default function CoursePage({ params }: { params: { slug: string } }) {
   const course = courseData[params.slug]
 
   if (!course) {
-    return <div>Course not found</div>
+    notFound()
   }
 
   return (
