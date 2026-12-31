@@ -52,17 +52,17 @@ export default function CodeLab() {
         {/* Header / Hero */}
         <header className="mb-16">
           <h1 className="mb-4 text-4xl">
-            The <span className="font-mono">CODE</span> Lab
+            UW::CODE Lab
           </h1>
           <p className="text-xl text-[var(--muted)] leading-relaxed max-w-2xl mb-8">
             Computational Observation of Digital Exposure
           </p>
-          <nav className="flex flex-wrap gap-x-5 gap-y-1">
+          <nav className="flex flex-wrap gap-2">
             {anchorSections.map(({ id, label }) => (
               <a
                 key={id}
                 href={`#${id}`}
-                className="font-sans text-base"
+                className="px-4 py-2 rounded-lg text-sm bg-[var(--background-secondary)] border border-[var(--border-color)] hover:border-[var(--link)] hover:no-underline"
               >
                 {label}
               </a>
@@ -237,7 +237,7 @@ export default function CodeLab() {
         {/* Join */}
         <section id="join" className="scroll-mt-24 mb-16">
           <h2 className="text-2xl font-semibold mb-6">Join</h2>
-          <div className="space-y-4">
+          <div className="card space-y-4">
             <p className="text-base md:text-lg leading-relaxed mb-0">
               If you are a current UW–Madison graduate student interested in the CODE Lab, please email <a href="mailto:ross.dahlke@wisc.edu">ross.dahlke@wisc.edu</a> for more details.
             </p>
@@ -253,10 +253,10 @@ export default function CodeLab() {
 
 function MemberCard({ member }: { member: LabMember }) {
   return (
-    <div className="h-full">
+    <div className="card !p-5 h-full">
       <div className="font-sans">
       {member.photo && (
-        <div className="relative w-60 max-w-full aspect-square rounded overflow-hidden mb-5">
+        <div className="relative w-60 max-w-full aspect-square rounded-2xl overflow-hidden mb-5">
           <Image
             src={member.photo}
             alt={member.name}

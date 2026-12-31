@@ -56,7 +56,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
 
 const h2 = 'text-2xl font-semibold mb-4'
 const link = 'text-[var(--link)] hover:text-[var(--link-hover)]'
-const button = 'inline-block px-6 py-3 rounded font-medium text-sm'
+const button = 'inline-block px-6 py-3 rounded-lg font-medium text-sm'
 
 export default function PaperPage({ params }: { params: { slug: string } }) {
   const paper = findPaper(params.slug)
@@ -71,7 +71,7 @@ export default function PaperPage({ params }: { params: { slug: string } }) {
     <article className="section">
       <div className="max-w-3xl mx-auto">
         <Link href="/research" className={`inline-block mb-8 text-sm ${link}`}>
-          Back to Research
+          <span aria-hidden="true">{'<-'}</span> Back to Research
         </Link>
 
         <header className="mb-12">
@@ -88,7 +88,7 @@ export default function PaperPage({ params }: { params: { slug: string } }) {
             <a href={paper.pdf} className={`${button} bg-[var(--link)] text-white hover:opacity-90`}>PDF</a>
             {paper.doi && (
               <a href={paper.doi} target="_blank" rel="noopener noreferrer" className={`${button} border border-[var(--border-color)] ${link}`}>
-                Read article
+                Read article <span aria-hidden="true">{'->'}</span>
               </a>
             )}
             {paper.supplement && (

@@ -41,7 +41,8 @@
 
 @layer base {
   html {
-    scroll-behavior: smooth;
+    font-size: 90%;
+    font-variant-ligatures: contextual common-ligatures;
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
   }
@@ -52,7 +53,8 @@
 
   h1, h2, h3, h4, h5, h6 {
     @apply font-sans font-bold;
-    letter-spacing: -0.01em;
+    /* Any letter-spacing turns off JetBrains Mono ligatures */
+    letter-spacing: normal;
   }
 
   h1 {
@@ -82,11 +84,11 @@
   }
 
   .nav-link {
-    @apply font-sans px-2 py-2 text-[var(--muted)] hover:text-[var(--text)] text-sm md:text-base;
+    @apply px-3 py-2 rounded-lg text-[var(--muted)] hover:text-[var(--text)] text-sm md:text-base;
   }
 
   .nav-link.active {
-    @apply text-[var(--text)] font-semibold;
+    @apply text-[var(--text)] font-semibold bg-[var(--background-secondary)];
   }
 
   .section {
@@ -94,7 +96,7 @@
   }
 
   .card {
-    @apply border-t border-[var(--border-color)] pt-5;
+    @apply bg-[var(--background-secondary)] p-6 md:p-8 rounded-2xl border border-[var(--border-color)];
   }
 
   .hide-scrollbar {

@@ -34,9 +34,9 @@ export default function Teaching() {
           Courses at the University of Wisconsin–Madison School of Journalism and Mass Communication.
         </p>
         {courses.map((course) => (
-          <section key={course.title} className="mb-10">
+          <section key={course.title} className="card mb-6">
             <h2 className="mb-2 text-xl leading-snug">{course.title}</h2>
-            <p className="mb-2">{course.description}</p>
+            <p className="mb-4 text-base">{course.description}</p>
             <p className="font-sans text-base">
               Syllabi:{' '}
               {course.semesters.map((semester, index) => (

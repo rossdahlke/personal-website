@@ -16,9 +16,8 @@ module.exports = {
         'code-teal-dark': '#17BEBB',
       },
       fontFamily: {
-        sans: ['var(--font-libre-franklin)', 'sans-serif'],
-        serif: ['var(--font-source-serif)', 'Georgia', 'serif'],
-        mono: ['var(--font-jetbrains-mono)'],
+        sans: ['var(--font-jetbrains-mono)', 'monospace'],
+        mono: ['var(--font-jetbrains-mono)', 'monospace'],
       },
     },
   },

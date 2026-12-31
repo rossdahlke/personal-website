@@ -1,22 +1,12 @@
 import './globals.css'
-import { JetBrains_Mono, Libre_Franklin, Source_Serif_4 } from 'next/font/google'
+import { JetBrains_Mono } from 'next/font/google'
 import { ThemeProvider } from '@/components/ThemeProvider'
 import { Navigation } from '@/components/Navigation'
 import { Analytics } from '@vercel/analytics/next'
 
-const libreFranklin = Libre_Franklin({
-  subsets: ['latin'],
-  variable: '--font-libre-franklin',
-})
-
-const sourceSerif = Source_Serif_4({
-  subsets: ['latin'],
-  style: ['normal', 'italic'],
-  variable: '--font-source-serif',
-})
-
 const jetbrainsMono = JetBrains_Mono({
   subsets: ['latin'],
+  style: ['normal', 'italic'],
   variable: '--font-jetbrains-mono',
 })
 
@@ -51,8 +41,8 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en" className={`${libreFranklin.variable} ${sourceSerif.variable} ${jetbrainsMono.variable}`}>
-      <body className="font-serif">
+    <html lang="en" className={`${jetbrainsMono.variable}`}>
+      <body className="font-mono">
         <ThemeProvider>
           <Navigation />
           <main className="container mx-auto py-8">

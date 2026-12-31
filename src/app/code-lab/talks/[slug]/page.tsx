@@ -39,10 +39,7 @@ export default function TalkPage({ params }: { params: { slug: string } }) {
             href="/code-lab#talks"
             className="inline-flex items-center text-sm text-[var(--link)] hover:text-[var(--link-hover)]"
           >
-            <svg className="w-4 h-4 mr-1 rotate-180" viewBox="0 0 20 20" fill="currentColor">
-              <path fillRule="evenodd" d="M12.293 5.293a1 1 0 011.414 0l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-2.293-2.293a1 1 0 010-1.414z" clipRule="evenodd" />
-            </svg>
-            Back to CODE Lab
+            <span aria-hidden="true">{'<-'}</span>&nbsp;Back to CODE Lab
           </Link>
         </div>
 
@@ -52,7 +49,7 @@ export default function TalkPage({ params }: { params: { slug: string } }) {
           </h1>
           <div className="flex flex-col sm:flex-row gap-6 items-start">
             {talk.speakerPhoto && (
-              <div className="relative w-24 h-24 rounded overflow-hidden flex-shrink-0">
+              <div className="relative w-24 h-24 rounded-lg overflow-hidden flex-shrink-0">
                 <Image
                   src={talk.speakerPhoto}
                   alt={talk.speaker}

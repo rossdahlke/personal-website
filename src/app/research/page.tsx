@@ -12,12 +12,10 @@ export const metadata = {
 
 export default async function Research() {
   const renderPublication = (pub: Publication, index: number, total: number) => (
-    <article
-      key={index}
-    >
-      <div className="space-y-2">
-        <h2 className="mb-0 text-lg md:text-xl font-semibold leading-snug">
-          <span className="text-[var(--muted)] font-normal">{total - index}.</span>{' '}
+    <article key={index} className="grid grid-cols-[2rem,1fr] gap-x-2">
+      <span className="text-base leading-6 text-[var(--muted)]">{total - index}</span>
+      <div className="space-y-1">
+        <h2 className="mb-0 text-base font-semibold leading-6">
           {paperSlug(pub) ? (
             <Link href={`/papers/${paperSlug(pub)}`} className="hover:text-[var(--link)]">
               {pub.title}
@@ -26,7 +24,7 @@ export default async function Research() {
             pub.title
           )}
         </h2>
-        <p className="mb-0 text-base text-[var(--muted)] leading-relaxed">
+        <p className="mb-0 text-sm text-[var(--muted)] leading-relaxed">
           <span dangerouslySetInnerHTML={{ __html: boldAuthorName(pub.authors, pub.isCoFirstAuthored) }} />
           {' '}({pub.year}). <span className="italic text-[var(--text)]">{pub.journal}</span>
           {pub.volume && `, ${pub.volume}`}
@@ -70,7 +68,7 @@ export default async function Research() {
                   rel="noopener noreferrer"
                   className="font-sans text-sm"
                 >
-                  Read article
+                  Read article <span aria-hidden="true">{'->'}</span>
                 </a>
               )}
             </div>
@@ -112,7 +110,7 @@ export default async function Research() {
             href="/cv"
             className="font-sans text-base"
           >
-            View full CV
+            View full CV <span aria-hidden="true">{'->'}</span>
           </a>
         </header>
 

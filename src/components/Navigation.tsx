@@ -20,7 +20,7 @@ export function Navigation() {
   const { theme, toggleTheme } = useTheme()
 
   return (
-    <nav className="border-b bg-[var(--background)] border-[var(--border-color)]">
+    <nav className="sticky top-0 z-50 border-b bg-[var(--background)] border-[var(--border-color)]">
       <div className="container mx-auto">
         <div className="flex items-center justify-between h-14 md:h-16">
           <div className="flex items-center space-x-1 md:space-x-2 overflow-x-auto hide-scrollbar">
@@ -34,11 +34,7 @@ export function Navigation() {
                   href={item.href}
                   className={`nav-link whitespace-nowrap ${isActive ? 'active' : ''}`}
                 >
-                  {item.label === 'CODE Lab' ? (
-                    <><span className="font-mono">CODE</span> Lab</>
-                  ) : (
-                    item.label
-                  )}
+                  {item.label}
                 </Link>
               )
             })}

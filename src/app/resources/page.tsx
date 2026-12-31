@@ -39,16 +39,16 @@ export default async function ResourcesPage() {
     <div className="section">
       <div className="max-w-3xl mx-auto">
         <h1 className="mb-8 text-4xl">Resources</h1>
-        <ul className="space-y-8">
+        <ul>
           {resources.map((resource: any) => (
-            <li key={resource.slug}>
-              <h2 className="mb-1 text-xl leading-snug">
+            <li key={resource.slug} className="grid sm:grid-cols-[7rem,1fr] gap-x-4 border-t border-[var(--border-color)] py-4">
+              <time dateTime={resource.date} className="text-sm leading-6 text-[var(--muted)]">{resource.date}</time>
+              <div>
+              <h2 className="mb-1 text-base font-semibold leading-6">
                 <Link href={resource.link || `/resources/${resource.slug}`}>{resource.title}</Link>
               </h2>
-              <p className="mb-1">{resource.description}</p>
-              <time className="font-sans text-sm text-[var(--muted)]">
-                {new Date(resource.date).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })}
-              </time>
+              <p className="mb-0 text-base">{resource.description}</p>
+              </div>
             </li>
           ))}
         </ul>
