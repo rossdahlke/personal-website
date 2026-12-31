@@ -2,6 +2,7 @@ import fs from 'fs'
 import path from 'path'
 import type { MetadataRoute } from 'next'
 import { courseData } from '@/data/courses'
+import { allPapers, paperSlug } from '@/lib/papers'
 import { pastTalks, upcomingTalks } from '@/data/lab'
 
 const siteUrl = 'https://rossdahlke.com'
@@ -28,6 +29,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${siteUrl}/code-lab/talks/${talk.slug}`,
   }))
 
+  const papers = allPapers.map((paper) => ({
+    url: `${siteUrl}/papers/${paperSlug(paper)}`,
+  }))
+
   const resourceDir = path.join(process.cwd(), 'content/resources')
   const resources = fs
     .readdirSync(resourceDir)
@@ -36,5 +41,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${siteUrl}/resources/${filename.replace(/\.md$/, '')}`,
     }))
 
-  return [...pages, ...courses, ...talks, ...resources]
+  return [...pages, ...papers, ...courses, ...talks, ...resources]
 }

@@ -1,4 +1,6 @@
+import Link from 'next/link'
 import { publications, preprints, Publication } from '@/data/publications'
+import { boldAuthorName, paperSlug } from '@/lib/papers'
 
 export const metadata = {
   title: 'Research',
@@ -9,26 +11,6 @@ export const metadata = {
 }
 
 export default async function Research() {
-  const boldAuthorName = (authors: string, isCoFirstAuthored: boolean = false) => {
-    let result = authors;
-
-    if (isCoFirstAuthored && !authors.includes('*')) {
-      // Add asterisks to co-first authors (Moore and Dahlke)
-      result = result.replace(/Moore, R\.( C\.)?/g, (match) => `${match}*`);
-    }
-
-    // Bold Dahlke's name (with or without existing asterisk)
-    result = result.replace(/Dahlke\*?, R\./g, (match) => {
-      if (isCoFirstAuthored && !match.includes('*')) {
-        return `<strong>Dahlke, R.*</strong>`;
-      }
-      return `<strong>${match}</strong>`;
-    });
-
-    // Clean up trailing comma if name is at the end
-    return result.replace(/,\s*$/g, '');
-  };
-
   const renderPublication = (pub: Publication, index: number, total: number) => (
     <article
       key={index}
@@ -38,10 +20,10 @@ export default async function Research() {
       <div className="space-y-2">
         <h2 className="mb-0 text-xl md:text-2xl font-medium text-[var(--text)] leading-tight group-hover:text-[var(--link)] transition-colors duration-300">
           <span className="text-[var(--muted)] font-normal">{total - index}.</span>{' '}
-          {pub.doi ? (
-            <a href={pub.doi} target="_blank" rel="noopener noreferrer" className="hover:text-[var(--link)] transition-colors duration-300">
+          {paperSlug(pub) ? (
+            <Link href={`/papers/${paperSlug(pub)}`} className="hover:text-[var(--link)] transition-colors duration-300">
               {pub.title}
-            </a>
+            </Link>
           ) : (
             pub.title
           )}
