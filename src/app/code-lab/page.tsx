@@ -90,7 +90,7 @@ export default function CodeLab() {
         <section id="people" className="scroll-mt-24 mb-16">
           <h2 className="text-2xl font-semibold mb-8">People</h2>
 
-          <div className="mb-10">
+          <div className="min-[832px]:max-w-[calc(50%-0.75rem)] mx-auto mb-6">
             <MemberCard member={director} />
           </div>
 
@@ -253,8 +253,8 @@ export default function CodeLab() {
 
 function MemberCard({ member }: { member: LabMember }) {
   return (
-    <div className="card !p-5 h-full">
-      <div className="font-sans">
+    <div className="card !p-5 h-full flex flex-col items-center text-center">
+      <div className="w-full flex flex-col items-center">
       {member.photo && (
         <div className="relative w-60 max-w-full aspect-square rounded-2xl overflow-hidden mb-5">
           <Image
