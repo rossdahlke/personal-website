@@ -14,14 +14,12 @@ export default async function Research() {
   const renderPublication = (pub: Publication, index: number, total: number) => (
     <article
       key={index}
-      className="group relative pl-8 before:content-[''] before:absolute before:left-0 before:top-0 before:w-[2px] before:h-full before:bg-[var(--border-color)] before:opacity-50 hover:before:bg-[var(--link)] before:transition-colors before:duration-300 animate-stagger-in"
-      style={{ animationDelay: `${index * 100}ms` }}
     >
       <div className="space-y-2">
-        <h2 className="mb-0 text-xl md:text-2xl font-medium text-[var(--text)] leading-tight group-hover:text-[var(--link)] transition-colors duration-300">
+        <h2 className="mb-0 text-lg md:text-xl font-semibold leading-snug">
           <span className="text-[var(--muted)] font-normal">{total - index}.</span>{' '}
           {paperSlug(pub) ? (
-            <Link href={`/papers/${paperSlug(pub)}`} className="hover:text-[var(--link)] transition-colors duration-300">
+            <Link href={`/papers/${paperSlug(pub)}`} className="hover:text-[var(--link)]">
               {pub.title}
             </Link>
           ) : (
@@ -50,12 +48,9 @@ export default async function Research() {
                   href={pub.pdf}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center text-sm text-[var(--link)] hover:text-[var(--link-hover)] group-hover:translate-x-1 transition-all duration-300"
+                  className="font-sans text-sm"
                 >
                   PDF
-                  <svg className="w-4 h-4 ml-1" viewBox="0 0 20 20" fill="currentColor">
-                    <path fillRule="evenodd" d="M12.293 5.293a1 1 0 011.414 0l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-2.293-2.293a1 1 0 010-1.414z" clipRule="evenodd" />
-                  </svg>
                 </a>
               )}
               {pub.supplement && (
@@ -63,12 +58,9 @@ export default async function Research() {
                   href={pub.supplement}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center text-sm text-[var(--link)] hover:text-[var(--link-hover)] group-hover:translate-x-1 transition-all duration-300"
+                  className="font-sans text-sm"
                 >
                   Supplement
-                  <svg className="w-4 h-4 ml-1" viewBox="0 0 20 20" fill="currentColor">
-                    <path fillRule="evenodd" d="M12.293 5.293a1 1 0 011.414 0l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-2.293-2.293a1 1 0 010-1.414z" clipRule="evenodd" />
-                  </svg>
                 </a>
               )}
               {pub.doi && (
@@ -76,27 +68,24 @@ export default async function Research() {
                   href={pub.doi}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center text-sm text-[var(--link)] hover:text-[var(--link-hover)] group-hover:translate-x-1 transition-all duration-300"
+                  className="font-sans text-sm"
                 >
                   Read article
-                  <svg className="w-4 h-4 ml-1" viewBox="0 0 20 20" fill="currentColor">
-                    <path fillRule="evenodd" d="M12.293 5.293a1 1 0 011.414 0l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-2.293-2.293a1 1 0 010-1.414z" clipRule="evenodd" />
-                  </svg>
                 </a>
               )}
             </div>
           )}
           {pub.mediaCoverage && pub.mediaCoverage.length > 0 && (
             <div className="pt-2">
-              <span className="text-sm font-medium text-[var(--muted)]">Media Coverage: </span>
-              <span className="text-sm">
+              <span className="font-sans text-sm text-[var(--muted)]">Media coverage: </span>
+              <span className="font-sans text-sm">
                 {pub.mediaCoverage.map((coverage, idx) => (
                   <span key={idx}>
                     <a
                       href={coverage.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-[var(--link)] hover:text-[var(--link-hover)] transition-colors duration-300"
+                      className="text-[var(--link)] hover:text-[var(--link-hover)]"
                     >
                       {coverage.outlet}
                     </a>
@@ -115,18 +104,15 @@ export default async function Research() {
     <div className="section">
       <div className="max-w-3xl mx-auto">
         <header className="mb-12">
-          <h1 className="mb-6 text-4xl md:text-5xl font-bold tracking-tight">Research</h1>
-          <p className="text-xl font-normal text-[var(--muted)] leading-relaxed max-w-2xl">
+          <h1 className="mb-5 text-4xl">Research</h1>
+          <p className="mb-3">
             I study political prediction markets and political information exposure and effects, online and in private messaging.
           </p>
           <a
             href="/cv"
-            className="group inline-flex items-center mt-6 text-sm text-[var(--link)] hover:text-[var(--link-hover)] transition-colors duration-300"
+            className="font-sans text-base"
           >
             View full CV
-            <svg className="w-4 h-4 ml-1 transition-transform duration-300 group-hover:translate-x-1" viewBox="0 0 20 20" fill="currentColor">
-              <path fillRule="evenodd" d="M12.293 5.293a1 1 0 011.414 0l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-2.293-2.293a1 1 0 010-1.414z" clipRule="evenodd" />
-            </svg>
           </a>
         </header>
 

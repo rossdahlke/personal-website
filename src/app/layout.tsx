@@ -1,12 +1,18 @@
 import './globals.css'
-import { Space_Grotesk, JetBrains_Mono } from 'next/font/google'
+import { JetBrains_Mono, Libre_Franklin, Source_Serif_4 } from 'next/font/google'
 import { ThemeProvider } from '@/components/ThemeProvider'
 import { Navigation } from '@/components/Navigation'
 import { Analytics } from '@vercel/analytics/next'
 
-const spaceGrotesk = Space_Grotesk({
+const libreFranklin = Libre_Franklin({
   subsets: ['latin'],
-  variable: '--font-space-grotesk',
+  variable: '--font-libre-franklin',
+})
+
+const sourceSerif = Source_Serif_4({
+  subsets: ['latin'],
+  style: ['normal', 'italic'],
+  variable: '--font-source-serif',
 })
 
 const jetbrainsMono = JetBrains_Mono({
@@ -45,14 +51,14 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en" className={`${spaceGrotesk.variable} ${jetbrainsMono.variable}`}>
-      <body className="font-sans">
+    <html lang="en" className={`${libreFranklin.variable} ${sourceSerif.variable} ${jetbrainsMono.variable}`}>
+      <body className="font-serif">
         <ThemeProvider>
           <Navigation />
           <main className="container mx-auto py-8">
             {children}
           </main>
-          <footer className="container mx-auto py-12 border-t border-[var(--border-color)]">
+          <footer className="container mx-auto py-8 font-sans border-t border-[var(--border-color)]">
             <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-6 text-sm text-[var(--muted)]">
               <div className="space-y-1">
                 <p className="mb-0 text-sm">University of Wisconsin–Madison</p>
@@ -64,7 +70,7 @@ export default function RootLayout({
                   href="https://github.com/rossdahlke"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-[var(--muted)] hover:text-[var(--text)] transition-colors duration-200"
+                  className="text-[var(--muted)] hover:text-[var(--text)]"
                   aria-label="GitHub"
                 >
                   <svg className="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
@@ -75,7 +81,7 @@ export default function RootLayout({
                   href="https://scholar.google.com/citations?user=y2g0vNwAAAAJ"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-[var(--muted)] hover:text-[var(--text)] transition-colors duration-200"
+                  className="text-[var(--muted)] hover:text-[var(--text)]"
                   aria-label="Google Scholar"
                 >
                   <svg className="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
@@ -86,7 +92,7 @@ export default function RootLayout({
                   href="https://x.com/ross_dahlke"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-[var(--muted)] hover:text-[var(--text)] transition-colors duration-200"
+                  className="text-[var(--muted)] hover:text-[var(--text)]"
                   aria-label="X"
                 >
                   <svg className="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
@@ -97,7 +103,7 @@ export default function RootLayout({
                   href="https://bsky.app/profile/did:plc:tpjypws5r3t3xvjqswqnxnf6"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-[var(--muted)] hover:text-[var(--text)] transition-colors duration-200"
+                  className="text-[var(--muted)] hover:text-[var(--text)]"
                   aria-label="Bluesky"
                 >
                   <svg className="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
@@ -106,7 +112,7 @@ export default function RootLayout({
                 </a>
               </div>
             </div>
-            <p className="mt-6 text-center text-sm text-[var(--muted)] mb-0">
+            <p className="mt-4 text-sm text-[var(--muted)] mb-0">
               &copy; {new Date().getFullYear()} Ross Dahlke
             </p>
           </footer>

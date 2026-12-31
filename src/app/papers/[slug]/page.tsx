@@ -55,8 +55,8 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
 }
 
 const h2 = 'text-2xl font-semibold mb-4'
-const link = 'text-[var(--link)] hover:text-[var(--link-hover)] transition-colors duration-300'
-const button = 'inline-block px-6 py-3 rounded-xl font-medium text-sm'
+const link = 'text-[var(--link)] hover:text-[var(--link-hover)]'
+const button = 'inline-block px-6 py-3 rounded font-medium text-sm'
 
 export default function PaperPage({ params }: { params: { slug: string } }) {
   const paper = findPaper(params.slug)
@@ -75,7 +75,7 @@ export default function PaperPage({ params }: { params: { slug: string } }) {
         </Link>
 
         <header className="mb-12">
-          <h1 className="mb-6 text-3xl md:text-4xl font-bold tracking-tight leading-tight">{paper.title}</h1>
+          <h1 className="mb-6 text-3xl md:text-4xl font-bold leading-tight">{paper.title}</h1>
           <p className="mb-2 text-base text-[var(--muted)] leading-relaxed">
             <span dangerouslySetInnerHTML={{ __html: boldAuthorName(paper.authors, paper.isCoFirstAuthored) }} />
           </p>

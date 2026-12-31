@@ -25,16 +25,15 @@ const p = 'text-base md:text-lg leading-relaxed'
 
 export default function WhoUsesPolymarket() {
   return (
-    <article className="pb-24 max-w-3xl mx-auto animate-fade-in">
+    <article className="pb-24 max-w-3xl mx-auto">
       <Link href="/code-lab#publications" className="inline-block mb-8 text-sm text-[var(--link)] hover:text-[var(--link-hover)]">
         Back to CODE Lab
       </Link>
 
       <header className="mb-12">
-        <p className="font-mono text-[var(--link)] uppercase tracking-[0.2em] text-sm mb-4">CODE Lab Report</p>
-        <h1 className="mb-6 text-3xl md:text-4xl font-bold tracking-tight leading-tight">Who Uses Polymarket?</h1>
+        <h1 className="mb-6 text-3xl md:text-4xl font-bold leading-tight">Who Uses Polymarket?</h1>
         <p className="text-base text-[var(--muted)] mb-6">Yingqi (Vicky) Huang and Ross Dahlke · August 2026</p>
-        <a href={pdf} className="inline-block px-6 py-3 bg-[var(--link)] text-white rounded-xl hover:opacity-90 font-medium text-sm">
+        <a href={pdf} className="inline-block px-6 py-3 bg-[var(--link)] text-white rounded hover:opacity-90 font-medium text-sm">
           Read the full report (PDF)
         </a>
       </header>

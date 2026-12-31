@@ -7,13 +7,9 @@
 
 # Introduction
 
-Welcome to the tutorial on "Visualizing Single-Participant Research Data with Line Plots using ggplot2 in R." This tutorial is designed for first-year graduate students who are embarking on their research journey and have little to no experience with data visualization in R.
+This tutorial is for first-year graduate students who have little to no experience with data visualization in R. It covers line plots for single-participant research data with ggplot2.
 
-Single-participant research studies play a vital role in various fields, including psychology, education, and healthcare. They involve the systematic observation of individual participants over time, allowing researchers to gain valuable insights into behavioral patterns, interventions, and treatment effects. One of the most powerful tools at your disposal for exploring and communicating the findings from such studies is data visualization.
-
-We will use the popular ggplot2 package in R, a versatile and powerful tool for creating a wide range of data visualizations.
-
-Throughout this tutorial, you will learn how to:
+You will learn how to:
 
 \- Set up your R environment and load the necessary packages.
 
@@ -25,15 +21,11 @@ Throughout this tutorial, you will learn how to:
 
 \- Customize and format your visualizations to meet publication standards.
 
-\- Apply your newfound skills to a real-world case study.
-
-By the end of this tutorial, you will have the knowledge and skills to effectively visualize single-participant research data, enabling you to communicate your findings with clarity and precision. So, let's get started with the fundamentals of ggplot2 and begin your journey into the world of data visualization for single-participant research!
+\- Apply these skills to an example case.
 
 # Section 1: Getting Started with ggplot2
 
 ## Installing and Loading ggplot2
-
-Before we dive into creating line plots for single-participant research data, we need to make sure that we have the necessary tools installed and loaded. We'll start by installing and loading the `tidyverse` package, which includes ggplot2 and other helpful packages for data manipulation and visualization.
 
 ### Installation
 
@@ -928,5 +920,3 @@ Dahlke, R. (2023). "Visualizing Single-Participant Data." GitHub. https://github
 MLA:
 
 Dahlke, Ross. "'Visualizing Single-Participant Data.'" GitHub, github.com/rossdahlke/tutorials/tree/main/visualizing-single-participant-data. 2023
-
-</rewritten_file> 

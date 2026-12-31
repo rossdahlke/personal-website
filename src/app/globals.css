@@ -10,8 +10,6 @@
   --muted: #666666;
   --link: #C5050C;
   --link-hover: #9B0000;
-  --gradient-start: rgba(197, 5, 12, 0.03);
-  --gradient-end: rgba(155, 0, 0, 0.01);
   --border-color: rgba(0, 0, 0, 0.1);
 }
 
@@ -22,8 +20,6 @@
   --muted: #999999;
   --link: #E87070;
   --link-hover: #F09090;
-  --gradient-start: rgba(232, 112, 112, 0.03);
-  --gradient-end: rgba(240, 144, 144, 0.01);
   --border-color: rgba(255, 255, 255, 0.1);
 }
 
@@ -33,8 +29,6 @@
   --background-secondary: #D6EDED;
   --link: #0E7C7B;
   --link-hover: #0A5E5D;
-  --gradient-start: rgba(14, 124, 123, 0.05);
-  --gradient-end: rgba(14, 124, 123, 0.01);
 }
 
 /* CODE Lab section — dark */
@@ -43,8 +37,6 @@
   --background-secondary: #142222;
   --link: #17BEBB;
   --link-hover: #1FE0DD;
-  --gradient-start: rgba(23, 190, 187, 0.05);
-  --gradient-end: rgba(23, 190, 187, 0.01);
 }
 
 @layer base {
@@ -55,13 +47,12 @@
   }
 
   body {
-    @apply bg-[var(--background)] text-[var(--text)] transition-colors duration-300;
-    letter-spacing: -0.02em;
+    @apply bg-[var(--background)] text-[var(--text)];
   }
 
   h1, h2, h3, h4, h5, h6 {
-    @apply font-sans font-bold tracking-tight;
-    letter-spacing: -0.03em;
+    @apply font-sans font-bold;
+    letter-spacing: -0.01em;
   }
 
   h1 {
@@ -77,11 +68,11 @@
   }
 
   p {
-    @apply mb-6 leading-relaxed text-lg text-[var(--muted)];
+    @apply mb-5 leading-relaxed text-lg;
   }
 
   a {
-    @apply text-[var(--link)] hover:text-[var(--link-hover)] transition-all duration-300;
+    @apply text-[var(--link)] hover:text-[var(--link-hover)] hover:underline underline-offset-2;
   }
 }
 
@@ -91,23 +82,19 @@
   }
 
   .nav-link {
-    @apply px-3 py-2 rounded-lg text-[var(--muted)] hover:text-[var(--text)] hover:bg-[var(--background-secondary)] transition-all duration-200 text-sm md:text-base;
+    @apply font-sans px-2 py-2 text-[var(--muted)] hover:text-[var(--text)] text-sm md:text-base;
   }
 
   .nav-link.active {
-    @apply text-[var(--text)] bg-[var(--background-secondary)];
+    @apply text-[var(--text)] font-semibold;
   }
 
   .section {
-    @apply py-24 animate-fade-in;
+    @apply py-8 md:py-14;
   }
 
   .card {
-    @apply bg-[var(--background-secondary)] p-6 md:p-8 rounded-2xl border border-[var(--border-color)] transition-all duration-300;
-  }
-
-  .gradient-bg {
-    @apply bg-gradient-subtle;
+    @apply border-t border-[var(--border-color)] pt-5;
   }
 
   .hide-scrollbar {
@@ -118,27 +105,4 @@
   .hide-scrollbar::-webkit-scrollbar {
     display: none;
   }
-}
-
-/* CODE Lab nav tab */
-.nav-link-lab.active {
-  background-color: rgba(14, 124, 123, 0.1);
-}
-[data-theme='dark'] .nav-link-lab.active {
-  background-color: rgba(23, 190, 187, 0.1);
-}
-
-/* Modern Scrollbar */
-::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
-}
-
-::-webkit-scrollbar-track {
-  @apply bg-transparent;
-}
-
-::-webkit-scrollbar-thumb {
-  @apply bg-[var(--muted)] bg-opacity-20 rounded-full 
-         hover:bg-opacity-30 transition-all duration-300;
 }

@@ -32,7 +32,7 @@ export default function CoursePage({ params }: { params: { slug: string } }) {
       <div className="max-w-4xl mx-auto">
         <header className="mb-16">
           <div className="flex flex-col md:flex-row md:items-baseline md:justify-between gap-4 mb-4">
-            <h1 className="text-4xl md:text-5xl font-bold tracking-tight">{course.code}: {course.title}</h1>
+            <h1 className="text-4xl">{course.code}: {course.title}</h1>
             <span className="text-[var(--muted)] font-medium">{course.semester}</span>
           </div>
           <p className="text-[var(--muted)] text-lg mb-2">{course.universityFull}</p>
@@ -40,15 +40,15 @@ export default function CoursePage({ params }: { params: { slug: string } }) {
         </header>
 
         <div className="space-y-12">
-          <section className="bg-[var(--background-secondary)] rounded-2xl p-8">
+          <section>
             <h2 className="text-2xl font-semibold mb-6">Course Logistics</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div>
-                <h3 className="font-medium mb-2">Schedule</h3>
+                <h3 className="text-lg font-semibold mb-1">Schedule</h3>
                 <p className="text-[var(--muted)]">{course.logistics.schedule}</p>
               </div>
               <div>
-                <h3 className="font-medium mb-2">Location</h3>
+                <h3 className="text-lg font-semibold mb-1">Location</h3>
                 <p className="text-[var(--muted)]">{course.logistics.location}</p>
               </div>
             </div>
@@ -58,7 +58,7 @@ export default function CoursePage({ params }: { params: { slug: string } }) {
             <h2 className="text-2xl font-semibold mb-6">Course Staff</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               {course.instructors.map((instructor, idx) => (
-                <div key={idx} className="bg-[var(--background-secondary)] rounded-2xl p-8">
+                <div key={idx} className="border-t border-[var(--border-color)] pt-4">
                   <h3 className="text-xl font-semibold mb-4">{instructor.role}</h3>
                   <div className="space-y-4">
                     <div>
@@ -89,7 +89,7 @@ export default function CoursePage({ params }: { params: { slug: string } }) {
             <h2 className="text-2xl font-semibold mb-6">Course Schedule</h2>
             <div className="space-y-8">
               {course.schedule.map((week, idx) => (
-                <div key={idx} className="bg-[var(--background-secondary)] rounded-2xl p-8">
+                <div key={idx} className="border-t border-[var(--border-color)] pt-4">
                   <h3 className="text-xl font-semibold mb-4">Week {week.week}: {week.dates}</h3>
                   <div className="space-y-6">
                     {week.sessions.map((session, sessionIdx) => (
@@ -129,7 +129,7 @@ export default function CoursePage({ params }: { params: { slug: string } }) {
             <div className="space-y-8">
               <div className="space-y-4">
                 {course.textbooks.required.map((book, idx) => (
-                  <div key={idx} className="bg-[var(--background-secondary)] rounded-xl p-6">
+                  <div key={idx} className="border-t border-[var(--border-color)] pt-4">
                     <h3 className="font-medium mb-2">{book.title}</h3>
                     <p className="text-[var(--muted)]">{book.author}</p>
                     <p className="text-sm text-[var(--muted)]">{book.publisher}</p>
@@ -142,7 +142,7 @@ export default function CoursePage({ params }: { params: { slug: string } }) {
                   <h3 className="text-xl font-semibold mt-8 mb-4">Recommended Reading</h3>
                   <div className="space-y-4">
                     {course.textbooks.recommended.map((book, idx) => (
-                      <div key={idx} className="bg-[var(--background-secondary)] rounded-xl p-6">
+                      <div key={idx} className="border-t border-[var(--border-color)] pt-4">
                         <h3 className="font-medium mb-2">{book.title}</h3>
                         <p className="text-[var(--muted)]">{book.author}</p>
                         <p className="text-sm text-[var(--muted)]">{book.publisher}</p>

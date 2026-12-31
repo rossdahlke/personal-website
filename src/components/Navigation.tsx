@@ -12,7 +12,7 @@ const navItems = [
   { href: '/teaching', label: 'Teaching' },
   { href: '/media', label: 'Media' },
   { href: '/resources', label: 'Resources' },
-  { href: '/code-lab', label: 'CODE Lab', className: 'nav-link-lab', matchPrefix: true },
+  { href: '/code-lab', label: 'CODE Lab', matchPrefix: true },
 ]
 
 export function Navigation() {
@@ -20,7 +20,7 @@ export function Navigation() {
   const { theme, toggleTheme } = useTheme()
 
   return (
-    <nav className="sticky top-0 z-50 backdrop-blur-md bg-[var(--background)] bg-opacity-80 border-b border-[var(--border-color)]">
+    <nav className="border-b bg-[var(--background)] border-[var(--border-color)]">
       <div className="container mx-auto">
         <div className="flex items-center justify-between h-14 md:h-16">
           <div className="flex items-center space-x-1 md:space-x-2 overflow-x-auto hide-scrollbar">
@@ -32,7 +32,7 @@ export function Navigation() {
                 <Link
                   key={item.href}
                   href={item.href}
-                  className={`nav-link whitespace-nowrap ${item.className || ''} ${isActive ? 'active' : ''}`}
+                  className={`nav-link whitespace-nowrap ${isActive ? 'active' : ''}`}
                 >
                   {item.label === 'CODE Lab' ? (
                     <><span className="font-mono">CODE</span> Lab</>
@@ -46,7 +46,7 @@ export function Navigation() {
           
           <button
             onClick={toggleTheme}
-            className="p-2 rounded-lg hover:bg-[var(--background-secondary)] transition-all duration-200 flex-shrink-0"
+            className="p-2 rounded-lg hover:bg-[var(--background-secondary)] flex-shrink-0"
             aria-label="Toggle theme"
           >
             {theme === 'light' ? (

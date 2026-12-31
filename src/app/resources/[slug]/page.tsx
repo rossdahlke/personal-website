@@ -68,7 +68,7 @@ export default async function ResourcePage({ params }: { params: { slug: string 
     <div className="section">
       <div className="max-w-3xl mx-auto">
         <header className="mb-16">
-          <h1 className="mb-4 text-4xl md:text-5xl font-bold tracking-tight">{resource.title}</h1>
+          <h1 className="mb-4 text-4xl">{resource.title}</h1>
           <div className="flex items-center text-gray-600 mb-8 space-x-4">
             <time className="text-[var(--muted)]">
               {new Date(resource.date).toLocaleDateString('en-US', {
@@ -88,7 +88,7 @@ export default async function ResourcePage({ params }: { params: { slug: string 
         
         <div 
           className="prose prose-lg prose-neutral dark:prose-invert max-w-none
-            prose-headings:font-bold prose-headings:tracking-tight
+            prose-headings:font-bold prose-headings:
             prose-h1:text-4xl prose-h2:text-3xl prose-h3:text-2xl
             prose-pre:bg-[var(--background-secondary)] prose-pre:border prose-pre:border-[var(--border-color)]
             prose-pre:p-4 prose-pre:my-4 prose-pre:overflow-x-auto prose-pre:rounded-lg

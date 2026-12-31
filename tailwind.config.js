@@ -16,36 +16,9 @@ module.exports = {
         'code-teal-dark': '#17BEBB',
       },
       fontFamily: {
-        sans: ['var(--font-space-grotesk)'],
+        sans: ['var(--font-libre-franklin)', 'sans-serif'],
+        serif: ['var(--font-source-serif)', 'Georgia', 'serif'],
         mono: ['var(--font-jetbrains-mono)'],
-      },
-      animation: {
-        'fade-in': 'fadeIn 0.5s ease-in-out',
-        'slide-up': 'slideUp 0.5s ease-out',
-        'slide-down': 'slideDown 0.3s ease-in',
-        'stagger-in': 'staggerIn 0.5s ease-out both',
-      },
-      keyframes: {
-        fadeIn: {
-          '0%': { opacity: '0' },
-          '100%': { opacity: '1' },
-        },
-        slideUp: {
-          '0%': { transform: 'translateY(10px)', opacity: '0' },
-          '100%': { transform: 'translateY(0)', opacity: '1' },
-        },
-        slideDown: {
-          '0%': { transform: 'translateY(-10px)', opacity: '0' },
-          '100%': { transform: 'translateY(0)', opacity: '1' },
-        },
-        staggerIn: {
-          '0%': { transform: 'translateY(16px)', opacity: '0' },
-          '100%': { transform: 'translateY(0)', opacity: '1' },
-        },
-      },
-      backgroundImage: {
-        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
-        'gradient-subtle': 'linear-gradient(to right, var(--gradient-start), var(--gradient-end))',
       },
     },
   },

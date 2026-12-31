@@ -1,11 +1,11 @@
 ---
 title: "My Personal Ergonomic Equipment Recommendations for Disability and Chronic Pain"
 date: "2025-03-22"
-description: "When dealing with chronic disability, having the right ergonomic equipment is essential – sharing personal experiences and practical recommendations for ergonomic setups."
+description: "The ergonomic equipment I use for my chronic disability and what I recommend."
 author: "Ross Dahlke"
 ---
 
-A lot of people ask me for advice about ergonomic equipment and the equipment that I use for my person chronic disability. I usually then ask people if there's anything specific that they're interested in, whether it be a desk, a keyboard, or anything else. The response I get every time is, "Everything!" So, instead of typing up my recommendations from scratch each time, I am consolidating my personal experiences and recommendations into this guide. Of course, you should always consult with your doctor and an ergonomist instead of just relying on one random person's experiences, but I hope some of these recommendations can get people started.
+A lot of people ask me for advice about ergonomic equipment and the equipment that I use for my personal chronic disability. I usually then ask people if there's anything specific that they're interested in, whether it be a desk, a keyboard, or anything else. The response I get every time is, "Everything!" So, instead of typing up my recommendations from scratch each time, I am consolidating my personal experiences and recommendations into this guide. Of course, you should always consult with your doctor and an ergonomist instead of just relying on one random person's experiences, but I hope some of these recommendations can get people started.
 
 ---
 
@@ -77,7 +77,7 @@ Traditional padded wrist rests may cause more harm than good by encouraging you 
 Excessive pressure on the wrists from padded supports can worsen your posture or cause strain.
 
 ### Recommendations
-- [Carpio from Deltahub](https://deltahub.io/): I personally use this wrist rest as it lets your wrist "glide," helping you to move your whole arm and not just your wirst. 
+- [Carpio from Deltahub](https://deltahub.io/): I personally use this wrist rest as it lets your wrist "glide," helping you to move your whole arm and not just your wrist. 
 
 ---
 
