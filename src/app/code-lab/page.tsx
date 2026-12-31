@@ -147,7 +147,7 @@ export default function CodeLab() {
             </div>
             <div className="space-y-1">
               <p className="text-base leading-relaxed pl-8 -indent-8 mb-0">
-                Dahlke*, R., Tu*, F., Wang*, Y.-C., Lu, Y., Engeda, B. W., &amp; Hancock, J. T. (2025). Contextualizing Misinformation: A User-Centric Approach to Linguistic and Topical Patterns in News Consumption. <em>Proceedings of the ACM on Human-Computer Interaction, 9</em>(CSCW1), 1-40. <a href="https://doi.org/10.1145/3757571" target="_blank" rel="noopener noreferrer">https://doi.org/10.1145/3757571</a>
+                Dahlke*, R., Tu*, F., Wang*, Y.-C., Lu, Y., Engeda, B. W., &amp; Hancock, J. T. (2025). Contextualizing Misinformation: A User-Centric Approach to Linguistic and Topical Patterns in News Consumption. <em>Proceedings of the ACM on Human-Computer Interaction, 9</em>(7), 1-40. <a href="https://doi.org/10.1145/3757571" target="_blank" rel="noopener noreferrer">https://doi.org/10.1145/3757571</a>
             </p>
             <p className="text-base leading-relaxed pl-8 -indent-8">
               Dahlke, R., Kumar, D., Durumeric, Z., &amp; Hancock, J. T. (2025). Quantifying the Systematic Bias in the Accessibility and Inaccessibility of Web Scraping Content from URL-Logged Web-Browsing Digital Trace Data. <em>Social Science Computer Review, 43</em>(5), 1071-1086. <a href="https://doi.org/10.1177/08944393231218214" target="_blank" rel="noopener noreferrer">https://doi.org/10.1177/08944393231218214</a>
