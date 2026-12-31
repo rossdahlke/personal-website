@@ -116,7 +116,7 @@ export default function CodeLab() {
                 Dahlke, R., Mine, N., Zhao, H., Huang, Y., &amp; Shah, D. (2026). Electoral Predictions on Polymarket: A Quantitative Description of Trading, Commenting, and Reacting. <em>Journal of Quantitative Description: Digital Media, 6</em>. <a href="https://doi.org/10.51685/jqd.2026.011" target="_blank" rel="noopener noreferrer">https://doi.org/10.51685/jqd.2026.011</a>
               </p>
               <p className="text-sm text-[var(--muted)] pl-8 mb-0">
-              Coverage: <a href="https://www.washingtonpost.com/politics/2026/06/23/why-prediction-markets-election-picks-are-useful-even-when-they-seem-wrong/" target="_blank" rel="noopener noreferrer">The Washington Post</a> · <a href="https://www.jsonline.com/story/news/politics/elections/2026/07/21/wisconsin-voters-kalshi-polymarket/90934870007/" target="_blank" rel="noopener noreferrer">Milwaukee Journal Sentinel</a>
+              Coverage: <a href="https://www.washingtonpost.com/politics/2026/06/23/why-prediction-markets-election-picks-are-useful-even-when-they-seem-wrong/" target="_blank" rel="noopener noreferrer">The Washington Post</a>
               </p>
             </div>
             <div className="space-y-1">
