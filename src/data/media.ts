@@ -8,6 +8,13 @@ export type MediaItem = {
 
 export const media: MediaItem[] = [
   {
+    outlet: "WBAY",
+    title: "Trump signs Death Bets Act as Cuba strike wagers raise questions",
+    url: "https://www.wbay.com/2026/12/30/trump-signs-death-bets-act-cuba-strike-wagers-raise-questions/",
+    date: "2026-12-30",
+    topic: "Prediction Markets"
+  },
+  {
     outlet: "Quartz",
     title: "Kalshi and Polymarket claim 98% accuracy on midterm race calls",
     url: "https://qz.com/kalshi-polymarket-98-accuracy-midterm-races-110626",
