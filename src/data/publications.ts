@@ -23,6 +23,7 @@ export const publications: Publication[] = [
     isCoFirstAuthored: true,
     year: 2026,
     journal: "Nature Communications",
+    pages: "Article 20956",
     doi: "https://doi.org/10.1038/s41467-026-80223-2",
     pdf: "/papers/dahlke-2026-ai-untrustworthy.pdf",
     supplement: "/papers/dahlke-2026-ai-untrustworthy-si.pdf"
@@ -119,7 +120,8 @@ export const publications: Publication[] = [
     title: "Going light: The effects of minimal mobile phone adoption on young adults' well-being depend on motivation",
     authors: "Lee, A. Y., Stevic, A., Walker-Keleher, G., Chen, C., Charity, E., Dahlke, R., & Hancock, J.",
     year: 2026,
-    journal: "Proceedings of the CHI Conference on Human Factors in Computing Systems",
+    journal: "Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems",
+    pages: "1-18",
     doi: "https://doi.org/10.1145/3772318.3791723",
     pdf: "/papers/lee-2026-going-light.pdf",
     award: "Best Paper Honorable Mention (top ~5% of submissions), ACM CHI 2026",
@@ -143,6 +145,7 @@ export const publications: Publication[] = [
     authors: "Lukito, J., Zhang, Y., Chen, B., Prochaska, S., Pruden, M. L., Yang, Y., Zhong, W., Brown, M. A., Dahlke, R., Greenfield, J., Suk, J., & Borah, P.",
     year: 2026,
     journal: "New Media & Society",
+    pages: "Article 14614448261470889",
     doi: "https://doi.org/10.1177/14614448261470889",
     pdf: "/papers/lukito-2026-cross-platformization.pdf"
   },
@@ -152,7 +155,7 @@ export const publications: Publication[] = [
     isCoFirstAuthored: true,
     year: 2025,
     journal: "Proceedings of the ACM on Human-Computer Interaction",
-    volume: "9(CSCW1)",
+    volume: "9(7)",
     pages: "1-40",
     doi: "https://doi.org/10.1145/3757571",
     pdf: "/papers/dahlke-2025-contextualizing.pdf"
@@ -172,6 +175,7 @@ export const publications: Publication[] = [
     year: 2025,
     journal: "Social Media + Society",
     volume: "11(2)",
+    pages: "Article 20563051251337541",
     doi: "https://doi.org/10.1177/20563051251337541",
     pdf: "/papers/lukito-2025-candidates.pdf"
   },
@@ -231,6 +235,7 @@ export const publications: Publication[] = [
     year: 2024,
     journal: "Media and Communication",
     volume: "12",
+    pages: "Article 7851",
     doi: "https://doi.org/10.17645/mac.7851",
     pdf: "/papers/lukito-2024-audio.pdf"
   },
@@ -240,7 +245,7 @@ export const publications: Publication[] = [
     isCoFirstAuthored: true,
     year: 2023,
     journal: "Nature Human Behaviour",
-    volume: "7",
+    volume: "7(7)",
     pages: "1096-1105",
     doi: "https://doi.org/10.1038/s41562-023-01564-2",
     pdf: "/papers/moore-2023-untrustworthy.pdf",

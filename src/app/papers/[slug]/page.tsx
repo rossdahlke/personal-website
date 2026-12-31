@@ -19,7 +19,7 @@ const findPaper = (slug: string) => allPapers.find((paper) => paperSlug(paper) =
 // Google Scholar reads these tags to identify the paper.
 function citationTags(paper: Publication) {
   const [, volume, issue] = paper.volume?.match(/^(\d+)(?:\((.+)\))?$/) ?? []
-  const [firstPage, lastPage] = paper.pages?.split('-') ?? []
+  const [firstPage, lastPage] = paper.pages?.replace('Article ', '').split('-') ?? []
   const venue = paper.journal.includes('Conference')
     ? 'citation_conference_title'
     : paper.journal === 'Social Science Research Council'
